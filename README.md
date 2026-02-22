@@ -51,7 +51,7 @@ I'm a Python developer with a passion for data analysis, numerical computing, an
 
 ## 📌 Featured Projects
 
-### [Badri - Personal Voice Assistant](https://github.com/joshikanhaiya07/badri-voice-assistant)
+### [Badri_Personal_Voice_Assistant](https://github.com/joshikanhaiya07/badri-voice-assistant)
 **Description:** A comprehensive personal voice assistant developed in Python with SQLite database integration. Badri leverages cutting-edge Python libraries and modules to provide seamless voice recognition, natural language processing, and text-to-speech capabilities.
 
 **Tech Stack:** Python, SQLite, NumPy, PyJokes, SpeechRecognition, pyttsx3, DateTime
